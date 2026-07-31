@@ -14,5 +14,6 @@ Route::view('profile', 'profile')
 
 
 Route::view('/first', 'first');
+Route::view('/actions', 'actions');
 
 require __DIR__.'/auth.php';
